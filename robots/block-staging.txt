@@ -1,0 +1,3 @@
+# STAGING SITES ONLY. Never upload this to a live site.
+User-agent: *
+Disallow: /

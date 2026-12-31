@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Product name",
+  "image": [
+    "https://example.com/product.jpg"
+  ],
+  "description": "Product description",
+  "sku": "SKU-001",
+  "brand": {
+    "@type": "Brand",
+    "name": "Brand name"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/product/",
+    "price": "49.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition"
+  }
+}

@@ -1,0 +1,6 @@
+# Upload as /robots.txt and replace example.com
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://example.com/sitemap_index.xml
